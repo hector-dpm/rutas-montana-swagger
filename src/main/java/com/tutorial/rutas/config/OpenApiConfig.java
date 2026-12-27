@@ -50,7 +50,7 @@ public class OpenApiConfig {
                                 + "Los datos de ejemplo son aproximados y con fines didácticos."))
                 // Servidor al que Swagger UI enviará las peticiones al pulsar "Execute".
                 .servers(List.of(new Server()
-                        .url("http://localhost:8081")
-                        .description("Servidor local de desarrollo")));
+                        .url("/")
+                        .description("Servidor actual")));
     }
 }
